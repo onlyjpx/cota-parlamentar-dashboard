@@ -1,0 +1,19 @@
+# ambiente virtual
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# dados coletados
+data/*.db
+data/*.parquet
+data/*.csv
+
+# segredos
+.env
